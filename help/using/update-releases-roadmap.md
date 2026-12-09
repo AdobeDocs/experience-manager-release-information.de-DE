@@ -22,9 +22,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1325'
-ht-degree: 88%
+ht-degree: 100%
 ---
 # Roadmap für [!DNL Experience Manager]-Versionen {#aem-releases-roadmap}
 
@@ -69,12 +69,12 @@ Für [!DNL Experience Manager] as a [!DNL Cloud Service] sind die folgenden V
 |---|---|---|---|
 | Wartungsversion [29643](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest?lang=de) | Automatisches Update | 7.–9. Dezember 2026 | Ziel |
 | Funktionsveröffentlichung 2026.12.0 | Funktionsaktivierung | 10. Dezember 2026 | Ziel |
-| Wartungsversion | Automatisches Update | 11.-13. Januar 2027 | Ziel |
-| Wartungsversion | Automatisches Update | &#x200B;25. bis 27. Januar 2027 | Ziel |
-| Funktionsversion 2027.1.0 | Funktionsaktivierung | &#x200B;28. Januar 2027 | Ziel |
-| Wartungsversion | Automatisches Update | &#x200B;8. bis 10. Februar 2027 | Ziel |
-| Wartungsversion | Automatisches Update | &#x200B;22. bis 24. Februar 2027 | Ziel |
-| Funktionsversion 2027.2.0 | Funktionsaktivierung | &#x200B;25. Februar 2027 | Ziel |
+| Wartungsversion | Automatisches Update | 11.–13. Januar 2027 | Ziel |
+| Wartungsversion | Automatisches Update | 25.–27. Januar 2027 | Ziel |
+| Funktionsveröffentlichung 2027.1.0 | Funktionsaktivierung | &#x200B;28. Januar 2027 | Ziel |
+| Wartungsversion | Automatisches Update | 8.–10. Februar 2027 | Ziel |
+| Wartungsversion | Automatisches Update | 22.–24. Februar 2027 | Ziel |
+| Funktionsveröffentlichung 2027.2.0 | Funktionsaktivierung | &#x200B;25. Februar 2027 | Ziel |
 
 >[!CAUTION]
 >
@@ -105,7 +105,7 @@ Produkt-Updates für [!DNL Experience Manager] 6.5 LTS werden über Service Pac
 
 >[!NOTE]
 >
-> Adobe empfiehlt, jedes LTS Service Pack für AEM 6.5 zu übernehmen, sobald es verfügbar wird. Planen Sie vierteljährliche Aktualisierungen ein, um von den neuesten Funktionen, Verbesserungen und Fehlerbehebungen zu profitieren.
+> Adobe empfiehlt, jedes AEM 6.5 LTS Service Pack zu installieren, sobald es verfügbar wird. Planen Sie vierteljährliche Updates ein, um von den neuesten Funktionen, Verbesserungen und Fehlerbehebungen zu profitieren.
 > 
 > Sicherheitskorrekturen sind nur für das neueste Service Pack verfügbar.
 
@@ -136,7 +136,7 @@ Produkt-Updates für [!DNL Experience Manager] 6.5 werden über Service Packs b
 >
 > 6.5.26.0 ist die letzte unterstützte Service-Pack-Version für AEM 6.5.
 >
-> Jedes Service Pack wird bis zu 18 Monate ab Veröffentlichung unterstützt – bis zum 28. Februar 2027. Weitere Informationen finden Sie unter [Produkte und Zeiträume für technischen Support](https://helpx.adobe.com/de/support/programs/eol-matrix.html#cq). Wenn Sie die erweiterte Unterstützung für 6.5 bis Februar 2028 genehmigt haben, sind Sicherheitskorrekturen nur für das zuletzt veröffentlichte Service Pack 26 verfügbar.
+> Jedes Service Pack wird bis zu 18 Monate ab Veröffentlichung unterstützt – bis zum 28. Februar 2027. Weitere Informationen finden Sie unter [Produkte und Zeiträume für technischen Support](https://helpx.adobe.com/de/support/programs/eol-matrix.html#cq). Wenn Sie die erweiterte Unterstützung für 6.5 bis Februar 2028 genehmigt haben, sind Sicherheitskorrekturen nur für das zuletzt veröffentlichte Service Pack 26 verfügbar.
 
 >[!NOTE]
 >
