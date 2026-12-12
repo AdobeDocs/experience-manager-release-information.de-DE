@@ -61,7 +61,7 @@ Für [!DNL Experience Manager] as a [!DNL Cloud Service] sind die folgenden V
 | Wartungsversion [29023](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | Automatisches Update | 26.–28. Oktober 2026 | Aktualisiert |
 | Funktionsveröffentlichung [2026.10.0](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | Funktionsaktivierung | 29. Oktober 2026 | Aktiviert |
 | Wartungsversion [29251](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | Automatisches Update | &#x200B;9. bis 11. November 2026 | Aktualisiert |
-| Funktionsveröffentlichung [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | Funktionsaktivierung | 19. November 2026 | Aktiviert |
+| Funktionsveröffentlichung [2026.11.0](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | Funktionsaktivierung | 19. November 2026 | Aktiviert |
 | Wartungsversion [29643](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest?lang=de) | Automatisches Update | 7.–9. Dezember 2026 | Aktualisiert |
 | Funktionsveröffentlichung [2026.12.0](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Funktionsaktivierung | 10. Dezember 2026 | Aktiviert |
 
